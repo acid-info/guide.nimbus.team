@@ -1,15 +1,1 @@
-{
-    "timestamp": "2024-08-20T12:29:38Z",
-    "git": {
-        "commit": "ce5689d6d86e472ef92ca47a0ba067e227a94c23",
-        "branch": "origin/nix-build",
-        "url": "git@github.com:acid-info/guide.nimbus.team.git"
-    },
-    "build": {
-        "id": "15",
-        "number": "15",
-        "name": "website/dev-guide.nimbus.team",
-        "slave": "linux-02",
-        "url": "https://ci.infra.status.im/job/website/job/dev-guide.nimbus.team/15/"
-    }
-}
+{"commit":"42b6c22c6585742fcd42a7559c788f826b01cedf","branch":"develop","run":"https://github.com/acid-info/guide.nimbus.team/actions/runs/48791638685","timestamp":"2026-12-11T13:27:57Z"}
